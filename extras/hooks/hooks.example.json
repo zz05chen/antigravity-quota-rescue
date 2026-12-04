@@ -1,0 +1,11 @@
+{
+  "context-compact-guard": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node --no-warnings \"<HOME>/.gemini/config/scripts/context-compact-guard.mjs\"",
+        "timeout": 5
+      }
+    ]
+  }
+}

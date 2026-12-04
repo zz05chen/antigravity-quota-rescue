@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" width="960" height="404" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,-apple-system,sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="oldG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="newG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="newCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="402" rx="16" fill="url(#bg3)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="28" y="20" width="290" height="24" rx="12" fill="#06281e" stroke="#34d399" stroke-opacity="0.55"/>
+  <text x="173" y="36" fill="#6ee7b7" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.4">SAME MODEL · SAME TASK (GEMINI 4 NEON HIGH)</text>
+  <text x="28" y="68" fill="#f8fafc" font-size="21" font-weight="800">精简自建智能体（direct-coder）vs 官方默认 Agent 同任务硬对照</text>
+  <text x="28" y="90" fill="#94a3b8" font-size="12.5">同模型、同复杂绘图交付任务实测；自定义 Agent 4× 倍率 (#1890) 已于 2026-11-30 撤销，现按正常 1× 计费</text>
+
+  <!-- Card 1: Tool Calls (26 vs 7, -73%) -->
+  <rect x="28" y="108" width="290" height="114" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="44" y="132" fill="#f1f5f9" font-size="13.5" font-weight="700">工具调用总次数</text>
+  <rect x="252" y="117" width="52" height="20" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="0.8"/>
+  <text x="278" y="131" fill="#6ee7b7" font-size="11" font-weight="800" text-anchor="middle">-73%</text>
+  <text x="44" y="160" fill="#94a3b8" font-size="11">官方默认</text>
+  <rect x="108" y="149" width="150" height="14" rx="4" fill="url(#oldG)"/>
+  <text x="266" y="160" fill="#cbd5e1" font-size="12" font-weight="700">26</text>
+  <text x="44" y="192" fill="#6ee7b7" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="108" y="181" width="40" height="14" rx="4" fill="url(#newG)"/>
+  <text x="156" y="192" fill="#6ee7b7" font-size="12.5" font-weight="800">7 次</text>
+
+  <!-- Card 2: Stage-2 Reviews (17 vs 7, -59%) -->
+  <rect x="335" y="108" width="290" height="114" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="351" y="132" fill="#f1f5f9" font-size="13.5" font-weight="700">Stage-2 云端预检次数</text>
+  <rect x="559" y="117" width="52" height="20" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="0.8"/>
+  <text x="585" y="131" fill="#6ee7b7" font-size="11" font-weight="800" text-anchor="middle">-59%</text>
+  <text x="351" y="160" fill="#94a3b8" font-size="11">官方默认</text>
+  <rect x="415" y="149" width="150" height="14" rx="4" fill="url(#oldG)"/>
+  <text x="573" y="160" fill="#cbd5e1" font-size="12" font-weight="700">17</text>
+  <text x="351" y="192" fill="#6ee7b7" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="415" y="181" width="62" height="14" rx="4" fill="url(#newG)"/>
+  <text x="485" y="192" fill="#6ee7b7" font-size="12.5" font-weight="800">7 次 (0次429)</text>
+
+  <!-- Card 3: Stage-3 Reviews (3 vs 0) -->
+  <rect x="642" y="108" width="290" height="114" rx="12" fill="#161b22" stroke="#34d399" stroke-opacity="0.55"/>
+  <text x="658" y="132" fill="#f1f5f9" font-size="13.5" font-weight="700">Stage-3 重型三审触发</text>
+  <rect x="854" y="117" width="64" height="20" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="0.8"/>
+  <text x="886" y="131" fill="#6ee7b7" font-size="11" font-weight="800" text-anchor="middle">0 触发</text>
+  <text x="658" y="160" fill="#94a3b8" font-size="11">默认对照组</text>
+  <rect x="722" y="149" width="136" height="14" rx="4" fill="#e11d48"/>
+  <text x="866" y="160" fill="#fda4af" font-size="12" font-weight="700">3 次</text>
+  <text x="658" y="192" fill="#6ee7b7" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="722" y="181" width="10" height="14" rx="4" fill="#34d399"/>
+  <text x="740" y="192" fill="#6ee7b7" font-size="12.5" font-weight="800">0 次（全程未升级）</text>
+
+  <!-- Card 4: Initial Context (~21K vs 13.6K, -35%) -->
+  <rect x="28" y="236" width="290" height="114" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="44" y="260" fill="#f1f5f9" font-size="13.5" font-weight="700">首轮基础上下文 (Init)</text>
+  <rect x="252" y="245" width="52" height="20" rx="10" fill="#0f2942" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="278" y="259" fill="#7dd3fc" font-size="11" font-weight="800" text-anchor="middle">-35%</text>
+  <text x="44" y="288" fill="#94a3b8" font-size="11">官方默认</text>
+  <rect x="108" y="277" width="142" height="14" rx="4" fill="url(#oldG)"/>
+  <text x="258" y="288" fill="#cbd5e1" font-size="12" font-weight="700">~21K</text>
+  <text x="44" y="320" fill="#7dd3fc" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="108" y="309" width="92" height="14" rx="4" fill="url(#newCyan)"/>
+  <text x="208" y="320" fill="#7dd3fc" font-size="12.5" font-weight="800">13.6K</text>
+
+  <!-- Card 5: Cache Read (444K vs 311K, -29.9%) -->
+  <rect x="335" y="236" width="290" height="114" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="351" y="260" fill="#f1f5f9" font-size="13.5" font-weight="700">累计缓存读取 (Cache Read)</text>
+  <rect x="553" y="245" width="58" height="20" rx="10" fill="#0f2942" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="582" y="259" fill="#7dd3fc" font-size="11" font-weight="800" text-anchor="middle">-29.9%</text>
+  <text x="351" y="288" fill="#94a3b8" font-size="11">官方默认</text>
+  <rect x="415" y="277" width="144" height="14" rx="4" fill="url(#oldG)"/>
+  <text x="567" y="288" fill="#cbd5e1" font-size="12" font-weight="700">444K</text>
+  <text x="351" y="320" fill="#7dd3fc" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="415" y="309" width="101" height="14" rx="4" fill="url(#newCyan)"/>
+  <text x="524" y="320" fill="#7dd3fc" font-size="12.5" font-weight="800">311K</text>
+
+  <!-- Card 6: Uncached Input & Time (84.2K vs 66.5K, -21%) -->
+  <rect x="642" y="236" width="290" height="114" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="658" y="260" fill="#f1f5f9" font-size="13.5" font-weight="700">未命中输入 &amp; 总耗时</text>
+  <rect x="860" y="245" width="58" height="20" rx="10" fill="#0f2942" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="889" y="259" fill="#7dd3fc" font-size="11" font-weight="800" text-anchor="middle">-21.0%</text>
+  <text x="658" y="288" fill="#94a3b8" font-size="11">官方默认</text>
+  <rect x="722" y="277" width="110" height="14" rx="4" fill="url(#oldG)"/>
+  <text x="838" y="288" fill="#cbd5e1" font-size="11.5" font-weight="700">84.2K · 7m28s</text>
+  <text x="658" y="320" fill="#7dd3fc" font-size="11" font-weight="700">自建智能体</text>
+  <rect x="722" y="309" width="87" height="14" rx="4" fill="url(#newCyan)"/>
+  <text x="815" y="320" fill="#7dd3fc" font-size="12" font-weight="800">66.5K · 6m30s</text>
+
+  <!-- Footer Strip -->
+  <rect x="28" y="362" width="904" height="28" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="480" y="380" fill="#cbd5e1" font-size="11.5" text-anchor="middle">💡 为什么自建精简智能体几乎不触发三审？更轻的系统提示词 + 零预检 read_file 优先 + 合并编辑校验 → 远离 Stage-2 429 阈值与长轨迹升级线</text>
+</svg>
