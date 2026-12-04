@@ -1,5 +1,9 @@
 # 🛟 Save Your Antigravity Quota — 拯救你的反重力额度，别让安全审核偷吃额度了
 
+<p align="center">
+  🌐 <strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.pt.md">Português</a>
+</p>
+
 > **为什么你的 Google Antigravity 额度体感缩水了 ~40%？**  
 > 不是官方暗砍了池子，而是尚未修复的公开 Bug **[`google-antigravity/antigravity-cli#1886`](https://github.com/google-antigravity/antigravity-cli/issues/1886)** —— 后台安全审查（Stage 3）会在你毫不知情的情况下，把 **25万–30万字符** 的整段会话轨迹重新送给大模型复审，**直接扣你的 5h 与周额度**，却完全不显示在本地对话记录和第三方统计面板里。
 >

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" font-family="'Segoe UI',system-ui,-apple-system,sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="446" rx="16" fill="url(#bg2)" stroke="#30363d" stroke-width="1.5"/>
+
+  <rect x="28" y="20" width="256" height="24" rx="12" fill="#3b0712" stroke="#fb7185" stroke-opacity="0.55"/>
+  <text x="156" y="36" fill="#fda4af" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.5">ROOT CAUSE · ANTIGRAVITY-CLI #1886 (OPEN)</text>
+  <text x="28" y="68" fill="#f8fafc" font-size="21" font-weight="800">What's Eating Your Quota? 3-Stage Safety Pipeline &amp; Trigger Rate Drop</text>
+  <text x="28" y="90" fill="#94a3b8" font-size="12.5">Official #1886 remains OPEN as of 2026-12-04 (57+ reports); custom-agent 4× (#1890) was reverted server-side on Nov 30</text>
+
+  <rect x="28" y="108" width="166" height="96" rx="10" fill="#161b22" stroke="#475569" stroke-width="1.2"/>
+  <text x="111" y="132" fill="#e2e8f0" font-size="13.5" font-weight="700" text-anchor="middle">Agent Tool Call</text>
+  <text x="111" y="154" fill="#94a3b8" font-size="11.5" text-anchor="middle">read_file / edit_file</text>
+  <text x="111" y="172" fill="#94a3b8" font-size="11.5" text-anchor="middle">run_command / MCP</text>
+  <text x="111" y="192" fill="#64748b" font-size="10.5" text-anchor="middle">Every call enters safety gate</text>
+
+  <line x1="194" y1="156" x2="220" y2="156" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="224" y="108" width="204" height="96" rx="10" fill="#06281e" stroke="#10b981" stroke-width="1.2"/>
+  <text x="326" y="131" fill="#6ee7b7" font-size="13" font-weight="800" text-anchor="middle">Stage 1 · agy_tool_safety</text>
+  <text x="326" y="152" fill="#d1fae5" font-size="11.5" text-anchor="middle">Local Allowlist · ~0.1ms · $0</text>
+  <text x="326" y="171" fill="#a7f3d0" font-size="11" text-anchor="middle">Built-in read_file passes locally</text>
+  <text x="326" y="191" fill="#34d399" font-size="10.5" font-weight="700" text-anchor="middle">✓ Key: prefer local read_file</text>
+
+  <line x1="428" y1="156" x2="454" y2="156" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="458" y="108" width="212" height="96" rx="10" fill="#271b07" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="564" y="131" fill="#fcd34d" font-size="13" font-weight="800" text-anchor="middle">Stage 2 · sir_flash_lite</text>
+  <text x="564" y="152" fill="#fef3c7" font-size="11.5" text-anchor="middle">Cloud Pre-Check · 1.1–1.5s/call</text>
+  <text x="564" y="171" fill="#fde68a" font-size="11" text-anchor="middle">All edit / Shell / MCP calls hit</text>
+  <text x="564" y="191" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">⚠ Bursts trip HTTP 429 cascade</text>
+
+  <line x1="670" y1="156" x2="696" y2="156" stroke="#fb7185" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <rect x="700" y="108" width="232" height="96" rx="10" fill="#2f0b14" stroke="#f43f5e" stroke-width="1.6"/>
+  <text x="816" y="130" fill="#fda4af" font-size="13" font-weight="800" text-anchor="middle">Stage 3 · severe_internal_risks</text>
+  <text x="816" y="150" fill="#ffe4e6" font-size="11.5" font-weight="700" text-anchor="middle">Model: gemini-4-hydrogen-sonar</text>
+  <text x="816" y="169" fill="#fecdd3" font-size="11" text-anchor="middle">Resends 250k–300k char trajectory</text>
+  <text x="816" y="190" fill="#fb7185" font-size="11" font-weight="800" text-anchor="middle">🔥 Bills 5h/Weekly · Invisible locally</text>
+
+  <rect x="28" y="224" width="904" height="202" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="46" y="250" fill="#f1f5f9" font-size="14.5" font-weight="700">Local language_server.log: Stage-3 Heavy Escalations per Hour</text>
+  <text x="914" y="250" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="end">After Rules: Heavy load -87.5%, Solo direct-coder = 0 triggers</text>
+
+  <text x="46" y="287" fill="#e2e8f0" font-size="12" font-weight="600">Before · Long Session (Nov 29, 32m)</text>
+  <rect x="292" y="271" width="405" height="22" rx="5" fill="url(#barRed)"/>
+  <text x="706" y="287" fill="#fda4af" font-size="12" font-weight="800">22.5 / hr</text>
+  <text x="772" y="287" fill="#94a3b8" font-size="11">12 calls · 23.1% S2→S3 · 0 blocks</text>
+
+  <text x="46" y="325" fill="#e2e8f0" font-size="12" font-weight="600">Pre-Tune · Heavy Swarm (Dec 04, 1.6h)</text>
+  <rect x="292" y="309" width="416" height="22" rx="5" fill="url(#barAmber)"/>
+  <text x="717" y="325" fill="#fcd34d" font-size="12" font-weight="800">23.1 / hr</text>
+  <text x="780" y="325" fill="#94a3b8" font-size="11">37 / 2,102 calls · 5.99% S2→S3</text>
+
+  <text x="46" y="363" fill="#f8fafc" font-size="12" font-weight="700">After Rules · Heavy Swarm (Dec 04, 11.5h)</text>
+  <rect x="292" y="347" width="52" height="22" rx="5" fill="url(#barCyan)"/>
+  <text x="354" y="363" fill="#7dd3fc" font-size="12" font-weight="800">2.9 / hr  (-87.5%)</text>
+  <text x="488" y="363" fill="#94a3b8" font-size="11">33 / 4,434 calls · 2.06% S2→S3 · 6 full hrs at 0</text>
+
+  <text x="46" y="401" fill="#6ee7b7" font-size="12" font-weight="700">Lean Custom Agent: direct-coder (Solo)</text>
+  <rect x="292" y="385" width="76" height="22" rx="11" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+  <text x="330" y="400" fill="#6ee7b7" font-size="11.5" font-weight="800" text-anchor="middle">0 Triggers</text>
+  <text x="380" y="401" fill="#a7f3d0" font-size="11.5">0 Stage-3 escalations · only 7 Stage-2 checks (0 HTTP 429s)</text>
+</svg>
